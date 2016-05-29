@@ -3,11 +3,12 @@
 ## Structures
 
 **Error Code**
-
+```
 struct CError{
     int err_code;
     String description;
 }
+```
 
 ErrCodes:
 
@@ -18,12 +19,14 @@ ErrCodes:
 
 **Attr**
 
+```
 struct Attr{
      String name;
      int type_id;
      bool is_prime;
      bool is_reference;
 }
+```
 
 type_id:
 
