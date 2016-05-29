@@ -25,7 +25,8 @@ struct Attr{
      bool is_reference;
 }
 
-type_id
+type_id:
+
 |type_id|meaning|
 |:-:|:-:|
 |0|int|
