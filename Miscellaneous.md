@@ -27,6 +27,7 @@ struct Attr{
 
 type_id
 |type_id|meaning|
+|:-:|:-:|
 |0|int|
 |1|varchar|
 |2|dates|
