@@ -11,7 +11,7 @@
 - `CError createTable(String DB_name, String table_name, String attr_name)`
 
 创建索引
-- `CError createIndex(String DB_name, String table_name, String attr_name, String index_name, int length, int offset, int type)`
+- `CError createIndex(String DB_name, String table_name, String attr_name, String index_name)`
 
 ### 删除
 
@@ -19,27 +19,27 @@
 - `CError dropDatabase (String DB_name)`
 
 删除表
-- `CError dropTable(String DB_name, String table_name, )`
+- `CError dropTable(String DB_name, String table_name)`
 
 删除索引
 - `CError dropIndex(String DB_name, String index_name)`
 
 删除表内所有元组
-- `CError emptyDable(String DB_name, String table_name, String index_name, count)`
+- `CError emptyTable(String DB_name, String table_name)`
 
 ### 获取
 
 获取给定表内所有属性
-- `String[] getAllAttributes(String DB_name, String table_name)`
+- `vector<string> getAllAttributes(string DB_name, string table_name);`
 
 获取给定表内所有详细属性
-- `Attr[] getAllAttributesDetail(String DB_name, String table_name)`
+- `vector<Attr> getAllAttributesDetail(string DB_name, string table_name);`
 
 获取特定属性详细信息
-- `String getAttributeDetail(String DB_name, String table_name, String attr_name)`
+- `Attr getAttributeDetail(string DB_name, string table_name, string attr_name);`
 
 获取特定数据库中所有索引信息
-- `Index[] getAllIndexes(String DB_name)`
+- `vector<Index> getAllIndexes(string DB_name, string table_name)`;
 
 ### 管理
 
